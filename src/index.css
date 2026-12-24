@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-number: "Bebas Neue", Impact, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-royal-white: #F8F7F2;
+  --color-champagne-gold: #C8A96A;
+  --color-gold-light: #DFC48D;
+  --color-midnight-navy: #101A30;
+  --color-deep-charcoal: #111318;
+  --color-obsidian: #0B0E14;
+  --color-muted-silver: #A8ADB7;
+}
+
+@layer base {
+  html {
+    background-color: #0B0E14;
+    color: #F8F7F2;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(200, 169, 106, 0.3);
+    color: #F8F7F2;
+  }
+}
+
+/* Bernabéu architectural grid on dark surfaces */
+.bernabeu-grid {
+  background-image:
+    linear-gradient(to right, rgba(200, 169, 106, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(248, 247, 242, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Subtle royal architectural pinstripes on Los Blancos white sections */
+.los-blancos-surface {
+  background-color: #F8F7F2;
+  background-image:
+    radial-gradient(circle at 88% 12%, rgba(200, 169, 106, 0.14), transparent 38%),
+    linear-gradient(to right, rgba(16, 26, 48, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 84px 84px;
+}
+
+.gold-card {
+  background: linear-gradient(155deg, rgba(16, 26, 48, 0.78) 0%, rgba(11, 15, 24, 0.95) 100%);
+  border: 1px solid rgba(200, 169, 106, 0.25);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(248, 247, 242, 0.08);
+}
+
+.gold-card:hover {
+  border-color: rgba(200, 169, 106, 0.58);
+}
+
+.royal-light-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(16, 26, 48, 0.12);
+  box-shadow: 0 18px 45px -24px rgba(16, 26, 48, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.royal-light-card:hover {
+  border-color: rgba(200, 169, 106, 0.78);
+  box-shadow: 0 22px 55px -20px rgba(200, 169, 106, 0.28);
+}
+
+/* Cursor-reactive spotlight layer inspired by reference portfolio */
+.spotlight-card {
+  position: relative;
+}
+
+.spotlight-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  background: radial-gradient(
+    320px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(200, 169, 106, 0.16),
+    transparent 70%
+  );
+}
+
+.spotlight-card:hover::after {
+  opacity: 1;
+}
+
+/* Mouse-driven Hero 3D parallax variables */
+.hero-stage {
+  --px: 0;
+  --py: 0;
+}
+
+.hero-text-parallax {
+  transform: translate3d(calc(var(--px) * -7px), calc(var(--py) * -5px), 0);
+  transition: transform 0.12s ease-out;
+}
+
+.hero-card-parallax {
+  transform: perspective(1000px)
+    translate3d(calc(var(--px) * 12px), calc(var(--py) * 10px), 0)
+    rotateY(calc(var(--px) * 6deg))
+    rotateX(calc(var(--py) * -5deg));
+  transition: transform 0.14s ease-out;
+  will-change: transform;
+}
+
+.hero-chip-a {
+  transform: translate3d(calc(var(--px) * 24px), calc(var(--py) * 18px), 0);
+}
+.hero-chip-b {
+  transform: translate3d(calc(var(--px) * -22px), calc(var(--py) * -16px), 0);
+}
+.hero-chip-c {
+  transform: translate3d(calc(var(--px) * 18px), calc(var(--py) * -22px), 0);
+}
+
+@keyframes floodlightPulse {
+  0%, 100% {
+    opacity: 0.42;
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: translateY(-6px) scale(1.03);
+  }
+}
+
+.floodlight-beam {
+  animation: floodlightPulse 7.5s ease-in-out infinite;
+}
+
+@keyframes caretBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.typing-caret {
+  animation: caretBlink 1s steps(1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floodlight-beam,
+  .typing-caret {
+    animation: none;
+  }
+  .hero-text-parallax,
+  .hero-card-parallax,
+  .hero-chip-a,
+  .hero-chip-b,
+  .hero-chip-c {
+    transform: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0E14;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 169, 106, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 169, 106, 0.6);
+}
