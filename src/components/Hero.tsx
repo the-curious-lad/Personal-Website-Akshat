@@ -273,7 +273,7 @@ export function Hero() {
             Java · Spring Boot
           </div>
           <div
-            className="hero-chip-b pointer-events-none absolute -left-5 bottom-28 z-20 hidden rounded-lg border border-[#101A30] bg-[#F8F7F2] px-3 py-1.5 font-[var(--font-mono)] text-[11px] font-bold text-[#101A30] shadow-[0_12px_25px_rgba(0,0,0,0.45)] lg:block"
+            className="hero-chip-b pointer-events-none absolute -left-8 top-44 z-20 hidden rounded-lg border border-[#101A30] bg-[#F8F7F2] px-3 py-1.5 font-[var(--font-mono)] text-[11px] font-bold text-[#101A30] shadow-[0_12px_25px_rgba(0,0,0,0.45)] lg:block"
             aria-hidden="true"
           >
             RabbitMQ · AWS S3
