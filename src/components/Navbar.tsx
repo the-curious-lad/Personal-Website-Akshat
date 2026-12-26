@@ -8,6 +8,7 @@ interface NavbarProps {
 }
 
 const NAV_ITEMS = [
+  { id: 'story', label: 'Story', href: '#story' },
   { id: 'dossier', label: 'Dossier', href: '#dossier' },
   { id: 'trophies', label: 'Trophies', href: '#trophies' },
   { id: 'attributes', label: 'Attributes', href: '#attributes' },

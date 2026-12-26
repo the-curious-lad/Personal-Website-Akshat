@@ -98,16 +98,16 @@ export function Hero() {
       ref={stageRef}
       className="hero-stage relative flex min-h-screen items-center overflow-hidden border-b border-[#C8A96A]/25 bg-[#080C16] pt-28 pb-16 sm:pt-32 sm:pb-24"
     >
-      {/* REAL Photograph: Santiago Bernabeu Night Exterior + Champions League Tifo Blend */}
+      {/* REAL Photograph: Santiago Bernabeu Champions League Night Interior */}
       <div className="pointer-events-none absolute inset-0 z-0" aria-hidden="true">
         <img
-          src="/images/backgrounds/bernabeu-night.jpg"
-          alt="Santiago Bernabéu stadium illuminated at night"
-          className="h-full w-full object-cover object-center opacity-60 scale-105"
+          src="/images/stadium/bernabeu-new-ucl.jpg"
+          alt="Santiago Bernabéu stadium interior during a Champions League night"
+          className="h-full w-full object-cover object-center opacity-55 scale-105"
           loading="eager"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#080C16]/80 via-[#101A30]/55 to-[#080C16]/95" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#080C16]/94 via-[#080C16]/68 to-[#101A30]/25" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#080C16]/82 via-[#101A30]/55 to-[#080C16]/95" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#080C16]/92 via-[#080C16]/68 to-[#101A30]/30" />
       </div>
 
       {/* Interactive Floodlight & Passing-Vector Canvas (hover + click shockwaves) */}

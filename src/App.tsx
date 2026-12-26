@@ -5,6 +5,7 @@ import { Preloader } from './components/Preloader';
 import { InteractiveFX } from './components/InteractiveFX';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
+import { RemontadaStory } from './components/RemontadaStory';
 import { PlayerDossier } from './components/PlayerDossier';
 import { TrophyCabinet } from './components/TrophyCabinet';
 import { PlayerAttributes } from './components/PlayerAttributes';
@@ -68,6 +69,7 @@ export function App() {
         <Navbar onTriggerGloryEasterEgg={triggerGloryEasterEgg} />
         <main>
           <Hero />
+          <RemontadaStory />
           <PlayerDossier />
           <TrophyCabinet />
           <PlayerAttributes />

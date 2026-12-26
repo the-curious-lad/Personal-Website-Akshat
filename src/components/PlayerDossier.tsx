@@ -52,8 +52,8 @@ export function PlayerDossier() {
               className="group relative overflow-hidden rounded-2xl border border-[#C8A96A]/55 bg-[#101A30] shadow-[0_24px_55px_rgba(16,26,48,0.24)]"
             >
               <img
-                src="/images/ronaldo/cr7-white-kit.jpg"
-                alt="Cristiano Ronaldo in Real Madrid white No. 7 kit during UEFA Champions League match"
+                src="/images/ronaldo/benzema-gold-kit.jpg"
+                alt="Real Madrid white and champagne-gold kit in SuperCopa action"
                 className="h-64 w-full object-cover object-top transition-transform duration-700 group-hover:scale-105 sm:h-72"
                 loading="lazy"
               />
@@ -61,14 +61,14 @@ export function PlayerDossier() {
               <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-5">
                 <div>
                   <span className="font-[var(--font-mono)] text-[10px] tracking-[0.22em] text-[#DFC48D] uppercase">
-                    No. 07 Era · Relentless Standard
+                    White &amp; Gold Era · Execution Standard
                   </span>
                   <p className="mt-0.5 font-[var(--font-display)] text-lg font-bold text-[#F8F7F2]">
-                    Execution Under Champions League Pressure
+                    Precision Under High-Stakes Pressure
                   </p>
                 </div>
                 <span className="rounded-full border border-[#C8A96A]/60 bg-[#0B0E14]/80 px-3 py-1 font-[var(--font-mono)] text-[10px] font-bold tracking-widest text-[#DFC48D]">
-                  CR7 · UCL
+                  SUPERCOPA
                 </span>
               </div>
             </motion.div>
