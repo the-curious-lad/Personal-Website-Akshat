@@ -1,65 +1,45 @@
-export interface PlayerDossierField {
-  label: string;
-  value: string;
-  sublabel?: string;
-}
-
-export const PLAYER_PROFILE = {
-  name: 'AKSHAT MANI TRIPATHI',
-  shortName: 'AKSHAT M. TRIPATHI',
-  squadNumber: '07',
-  tagline: 'Building Intelligent Systems. Engineering What Comes Next.',
-  supportingLine:
-    'Software Engineer focused on backend systems, distributed architectures and intelligent AI applications.',
-  positioning: 'Software Engineer · Backend Engineering · Distributed Systems · AI Engineering',
-  clubStatus: 'Free Agent · Open to SDE & Backend Roles (Remote / On-Site)',
-  academy: 'National Institute of Technology, Hamirpur',
-  degree: 'B.Tech in Computer Science and Engineering',
-  tenure: '2023 – 2027',
-  cgpa: '8.12 / 10',
+export const PROFILE = {
+  name: 'Akshat Mani Tripathi',
+  shortName: 'Akshat Tripathi',
+  kicker: 'NIT Hamirpur · CSE 2027',
+  headline: 'Backend engineer building distributed systems and AI applications.',
   email: 'iamak2407@gmail.com',
+  resumePath: '/resume.pdf',
   links: {
-    githubPrimary: 'https://github.com/the-curious-lad',
-    githubSecondary: 'https://github.com/iam-akshat01',
+    github: 'https://github.com/the-curious-lad',
     linkedin: 'https://www.linkedin.com/in/akshat-mani-tripathi-81903928b/',
     leetcode: 'https://leetcode.com/u/iamakshat2407/',
     codeforces: 'https://codeforces.com/profile/iam_akshat__',
   },
-  dossier: [
-    {
-      label: 'Position',
-      value: 'Software Engineer',
-      sublabel: 'Backend & Distributed Systems',
-    },
-    {
-      label: 'Preferred Foot',
-      value: 'Java · C++',
-      sublabel: 'With TypeScript, JavaScript & Python',
-    },
-    {
-      label: 'Play Style',
-      value: 'Event-Driven Architecture',
-      sublabel: 'Microservices · Async Pipelines · AI Agents',
-    },
-    {
-      label: 'Key Strength',
-      value: 'Problem Solving',
-      sublabel: '750+ DSA · System Design · Clean Contracts',
-    },
-    {
-      label: 'Current Club',
-      value: 'Open for Transfer',
-      sublabel: 'Seeking SDE / Backend / AI Eng (Remote & Hybrid)',
-    },
-    {
-      label: 'Academy',
-      value: 'NIT Hamirpur',
-      sublabel: 'B.Tech CSE (2023–2027) · CGPA 8.12',
-    },
-  ] satisfies PlayerDossierField[],
-  narrative: [
-    'Computer Science undergraduate at NIT Hamirpur building backend systems where services communicate reliably under async load, strict state machines, and clear data contracts — not just CRUD endpoints on the happy path.',
-    'My core foundation sits in Java, C++, Spring Boot, Node.js, PostgreSQL, and RabbitMQ message-driven pipelines, paired with competitive programming discipline across 750+ solved algorithmic problems.',
-    'Increasingly, I bring that same systems rigor into AI engineering — structuring deterministic controllers around multi-agent LLM workflows, vector search retrieval, and schema-validated outputs.',
+  proofStrip: [
+    { value: '750+', label: 'DSA problems solved' },
+    { value: 'Pupil', label: 'Codeforces rank' },
+    { value: '#37', label: 'Math Olympiad global rank' },
+    { value: '8.12', label: 'CGPA at NIT Hamirpur' },
   ],
+  education: {
+    institution: 'National Institute of Technology, Hamirpur',
+    degree: 'B.Tech in Computer Science and Engineering',
+    period: '2023 – 2027',
+    cgpa: '8.12 / 10',
+    coursework: [
+      'Data Structures & Algorithms',
+      'Database Management Systems',
+      'Operating Systems',
+      'Computer Networks',
+      'System Design',
+      'Object-Oriented Programming',
+    ],
+  },
+  leadership: {
+    title: 'HackOnHills — 36-Hour National Hackathon',
+    role: 'PR Team Lead & App Team Executive',
+    year: '2024',
+    summary:
+      'Led public relations and participant communications for NIT Hamirpur’s national hackathon with 1,200+ participants across 300+ teams, coordinating logistics and judging pipelines with 15+ mentors.',
+    highlights: [
+      '1,200+ participants across 300+ teams nationwide',
+      'Coordinated judging pipelines and technical sessions with 15+ mentors',
+    ],
+  },
 };

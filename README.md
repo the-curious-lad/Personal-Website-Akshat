@@ -1,49 +1,49 @@
-# Akshat Mani Tripathi — No. 07 | Developer Portfolio
+# Akshat Mani Tripathi — Portfolio
 
-A cinematic, editorial developer portfolio inspired by **Santiago Bernabéu night stadium architecture**, **Real Madrid royal typography**, and **Cristiano Ronaldo's iconic No. 7 era** — crafted to communicate backend, distributed systems, and AI engineering credibility.
+An editorial engineering portfolio with a quiet Real Madrid palette (`#0B0E14` / `#101A30` / `#C8A96A` / `#F8F7F2`) and an understated `07` motif, focused on backend engineering, distributed systems, and AI applications.
 
 ## Tech Stack
 
 - **Framework:** React 19 + TypeScript + Vite
-- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`) with bespoke Bernabéu dark/navy/gold tokens
-- **Motion:** Framer Motion (`MotionConfig reducedMotion="user"` for full accessibility)
+- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`) with Cinzel, Plus Jakarta Sans, and JetBrains Mono
+- **Motion:** Framer Motion (`MotionConfig reducedMotion="user"`)
 - **Icons:** Lucide React
-- **Architecture:** 100% static frontend-first, data-driven via `src/data/`
+- **Architecture:** Static frontend-first, data-driven via `src/data/`
 
 ## Project Structure
 
 ```text
-akshat-portfolio/
+Personal Website/
 ├── public/
 │   ├── images/
-│   │   ├── akshat-portrait.jpg
-│   │   └── stadium-night.jpg
+│   │   ├── backgrounds/bernabeu-night.jpg
+│   │   ├── details/akshat-portrait.jpg
+│   │   └── stadium/bernabeu-new-ucl.jpg
 │   ├── favicon.svg
 │   └── 404.html
 ├── src/
 │   ├── components/
-│   │   ├── ContactSection.tsx
-│   │   ├── EuropeanGlory.tsx
-│   │   ├── Footer.tsx
+│   │   ├── ArchitectureDiagram.tsx
+│   │   ├── ContactFooter.tsx
+│   │   ├── ExperienceEducation.tsx
+│   │   ├── FeaturedProjectRow.tsx
 │   │   ├── Hero.tsx
-│   │   ├── LeadershipEducation.tsx
 │   │   ├── Navbar.tsx
-│   │   ├── PlayerAttributes.tsx
-│   │   ├── PlayerDossier.tsx
-│   │   ├── Preloader.tsx
 │   │   ├── ProjectModal.tsx
-│   │   └── TrophyCabinet.tsx
+│   │   ├── ProofStrip.tsx
+│   │   ├── RoyalCrest.tsx
+│   │   └── SkillsSection.tsx
 │   ├── data/
 │   │   ├── profile.ts
 │   │   ├── projects.ts
-│   │   ├── skills.ts
-│   │   └── stats.ts
+│   │   └── skills.ts
 │   ├── App.tsx
 │   ├── index.css
 │   └── main.tsx
 ├── index.html
 ├── package.json
 ├── tsconfig.json
+├── vercel.json
 └── vite.config.ts
 ```
 
@@ -63,14 +63,14 @@ npm run build
 npm run preview
 ```
 
-This runs `tsc --noEmit` followed by `vite build`, outputting static assets to `dist/`.
+Runs `tsc --noEmit` followed by `vite build`, outputting static assets to `dist/`.
 
 ## Deployment
 
-The `dist/` directory is a pure static bundle compatible with:
+Configured for static deployment on **Vercel** (`vercel.json` handles clean static serving and fallback routing):
 
-- **Vercel:** Connect repository or run `npx vercel --prod` (Build command: `npm run build`, Output directory: `dist`)
-- **Netlify:** Build command `npm run build`, Publish directory `dist`
-- **GitHub Pages:** Build `dist/` and publish to `gh-pages` branch (or set `base` in `vite.config.ts` if hosted under a subpath)
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
+- **Environment variables:** None required
 
-No environment variables or backend services are required.
+Add your resume PDF at `public/resume.pdf` if you want to link it from the navigation bar and hero section.

@@ -1,77 +1,31 @@
-interface RoyalCrestProps {
-  variant?: 'dark' | 'light';
-  size?: 'sm' | 'md' | 'lg';
-}
-
 /**
- * Metallic champagne-gold engraved royal crown + 07 geometric monogram crest.
+ * Minimal quiet geometric crest featuring an understated 07 motif.
  */
-export function RoyalCrest({ variant = 'dark', size = 'md' }: RoyalCrestProps) {
-  const dims =
-    size === 'sm' ? 'h-9 w-9' : size === 'lg' ? 'h-16 w-16' : 'h-11 w-11';
-  const isLight = variant === 'light';
-  const gradId = `goldGrad-${variant}-${size}`;
-
+export function RoyalCrest() {
   return (
     <svg
-      viewBox="0 0 84 94"
-      className={`${dims} drop-shadow-[0_4px_12px_rgba(200,169,106,0.32)]`}
+      viewBox="0 0 36 40"
+      className="h-8 w-8 shrink-0"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <defs>
-        <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#F3DFA8" />
-          <stop offset="48%" stopColor="#C8A96A" />
-          <stop offset="100%" stopColor="#8E6F32" />
-        </linearGradient>
-      </defs>
-
-      {/* Intricate Royal Crown */}
       <path
-        d="M23 22L27 10L35 16.5L42 8L49 16.5L57 10L61 22H23Z"
-        fill={`url(#${gradId})`}
-        stroke={isLight ? '#101A30' : '#F8F7F2'}
-        strokeWidth="1.3"
+        d="M11 9L13.5 4.5L18 7.5L22.5 4.5L25 9H11Z"
+        stroke="#C8A96A"
+        strokeWidth="1.25"
         strokeLinejoin="round"
       />
-      <circle cx="27" cy="9.5" r="1.9" fill="#F3DFA8" />
-      <circle cx="42" cy="7" r="2.3" fill="#F3DFA8" />
-      <circle cx="57" cy="9.5" r="1.9" fill="#F3DFA8" />
-      <rect x="22" y="23" width="40" height="4.5" rx="2" fill={`url(#${gradId})`} />
-
-      {/* Outer Medallion Ring */}
-      <circle
-        cx="42"
-        cy="58"
-        r="28"
-        fill={isLight ? '#F8F7F2' : '#0B0E14'}
-        stroke={`url(#${gradId})`}
-        strokeWidth="3"
-      />
-      <circle
-        cx="42"
-        cy="58"
-        r="23"
-        stroke={isLight ? '#101A30' : '#C8A96A'}
-        strokeOpacity="0.45"
-        strokeWidth="1"
-      />
-
-      {/* Diagonal Royal Sash */}
-      <path d="M23 73L57 39L61 43L27 77Z" fill={`url(#${gradId})`} fillOpacity="0.32" />
-
-      {/* Bold 07 Monogram */}
+      <circle cx="18" cy="24" r="12" fill="#101A30" stroke="#C8A96A" strokeWidth="1.25" />
       <text
-        x="42"
-        y="66.5"
+        x="18"
+        y="28"
         textAnchor="middle"
-        fill={isLight ? '#101A30' : '#F8F7F2'}
-        fontSize="25"
-        fontWeight="800"
-        fontFamily="Bebas Neue, Impact, sans-serif"
-        letterSpacing="1.6"
+        fill="#F8F7F2"
+        fontSize="11"
+        fontWeight="600"
+        fontFamily="JetBrains Mono, monospace"
+        letterSpacing="0.5"
       >
         07
       </text>
